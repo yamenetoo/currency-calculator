@@ -26,3 +26,7 @@ Verify exchange rates independently before using results for financial transacti
 ## بالعربية
 
 حاسبة ويب باللغة العربية لتحويل العملات والحسابات المتعلقة بالليرة السورية. شغّل الخادم المحلي كما هو موضح أعلاه وافتح التطبيق في المتصفح.
+
+## Feedback
+
+If this Arabic currency calculator is useful, you can star the repository to bookmark it. Please report reproducible bugs through [GitHub Issues](https://github.com/yamenetoo/currency-calculator/issues), without including personal financial information.
